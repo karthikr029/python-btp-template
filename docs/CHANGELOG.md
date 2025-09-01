@@ -8,6 +8,6 @@ All notable changes to this project will be documented in this file.
 - Template for python cloud foundry application.
 - uv support for dependency and project management.
 - pre-commit config for automatically updating requirements file.
-- Manifest based deplotment descriptor.
+- Manifest based deployment descriptor.
 - `cfignore` file to ignore unwanted files to be uploaded during deployment.
 
